@@ -1,16 +1,69 @@
-## Hi there 👋
 
-<!--
-**HINDUJAKR/HINDUJAKR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hinduja KR!
 
-Here are some ideas to get you started:
+### Aspiring VLSI Design Verification Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Electronics and Communication Engineering undergraduate
+with a strong interest in RTL Design, Functional Verification,
+FPGA Implementation and Semiconductor Technology.
+
+---
+
+## About Me
+
+- B.E. Electronics and Communication Engineering (2023–2027)
+- VLSI Summer Intern at NIT Tiruchirappalli
+- Hands-on experience in Verilog RTL Design and FPGA Implementation
+- Interested in ASIC Design Verification and Verification Automation
+- Building practical skills through projects and HDLBits
+
+## Technical Skills
+
+![Verilog](https://img.shields.io/badge/Verilog-RTL_Design-blue?style=flat-square)
+![FPGA](https://img.shields.io/badge/FPGA-Implementation-teal?style=flat-square)
+![Vivado](https://img.shields.io/badge/Xilinx-Vivado-red?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+| Domain | Skills |
+|---|---|
+| Digital Design | Digital Electronics, Verilog, RTL, FSM |
+| Verification | Testbenches, RTL Simulation, Debugging |
+| FPGA | Xilinx Vivado, FPGA Implementation |
+| Programming | Python, C Fundamentals |
+| Automation | Test Vector Generation, CSV Logging |
+
+## Currently Learning
+
+- SystemVerilog
+- Universal Verification Methodology (UVM)
+- Static Timing Analysis (STA)
+- CMOS VLSI Design
+- Linux and Shell Scripting
+- Git and GitHub
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| 5-Module CPU Architecture | Verilog-based CPU with ALU, PC, CU, IM and DM |
+| Dual Operand ALU | Arithmetic and logical operations using Verilog |
+| VLSI Design Lab | Digital circuits implemented and simulated in Verilog |
+| Automated Test Data Logger | Python-based automated testing and result analysis |
+
+## Practical Learning
+
+- HDLBits – Verilog problem solving
+- RTL design and functional verification
+- Python-based verification automation
+- FPGA simulation and implementation
+
+## Research and Achievements
+
+- VLSI Summer Internship – NIT Tiruchirappalli
+- Research publication on Rook-Shaped Microstrip Patch Antenna
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/hinduja-kr/)
+
