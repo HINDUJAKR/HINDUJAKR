@@ -73,15 +73,6 @@ FPGA Implementation and Semiconductor Technology.
 ![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
 
-## Currently Learning
-
-- SystemVerilog
-- Universal Verification Methodology (UVM)
-- Static Timing Analysis (STA)
-- CMOS VLSI Design
-- Linux and Shell Scripting
-- Git and GitHub
-
 ## Featured Projects
 
 | Project | Description |
