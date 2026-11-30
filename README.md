@@ -63,7 +63,13 @@ FPGA Implementation and Semiconductor Technology.
 - Research publication on Rook-Shaped Microstrip Patch Antenna
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
-## Connect With Me
+## Connect & Practice
 
-[LinkedIn](https://www.linkedin.com/in/hinduja-kr/)
+<a href="https://www.linkedin.com/in/hinduja-kr/">
+  <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="40" height="40">
+</a>
+&nbsp;&nbsp;
+<a href="https://hdlbits.01xz.net/wiki/Special:VlgStats/F61C1910C825ACD3">
+  <img src="https://cdn-icons-png.flaticon.com/512/900/900618.png" alt="HDLBits" width="40" height="40">
+</a>
 
