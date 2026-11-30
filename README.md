@@ -70,7 +70,7 @@ FPGA Implementation and Semiconductor Technology.
 
 ### Development Tools
 
-![Git](https://img.shields.io/badge/Git-FFF2B2?style=flat)
+![Git](https://img.shields.io/badge/Git-C8E6C9?style=flat)
 ![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
 
