@@ -73,15 +73,6 @@ FPGA Implementation and Semiconductor Technology.
 ![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
 
-
-| Domain | Skills |
-|---|---|
-| Digital Design | Digital Electronics, Verilog, RTL, FSM |
-| Verification | Testbenches, RTL Simulation, Debugging |
-| FPGA | Xilinx Vivado, FPGA Implementation |
-| Programming | Python, C Programming |
-| Automation | Test Vector Generation, CSV Logging |
-
 ## Currently Learning
 
 - SystemVerilog
