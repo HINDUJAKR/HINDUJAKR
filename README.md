@@ -47,7 +47,7 @@ FPGA Implementation and Semiconductor Technology.
 |---|---|
 | 5-Module CPU Architecture | Verilog-based CPU with ALU, PC, CU, IM and DM |
 | Dual Operand ALU | Arithmetic and logical operations using Verilog |
-| VLSI Design Lab | Digital circuits implemented and simulated in Verilog |
+| VLSI RTL Design Lab | Digital circuits implemented and simulated in Verilog |
 | Automated Test Data Logger | Python-based automated testing and result analysis |
 
 ## Practical Learning
