@@ -17,12 +17,62 @@ FPGA Implementation and Semiconductor Technology.
 - Interested in ASIC Design Verification and Verification Automation
 - Building practical skills through projects and HDLBits
 
-## Technical Skills
+## Acquired Technical Domains
 
-![Verilog](https://img.shields.io/badge/Verilog-RTL_Design-blue?style=flat-square)
-![FPGA](https://img.shields.io/badge/FPGA-Implementation-teal?style=flat-square)
-![Vivado](https://img.shields.io/badge/Xilinx-Vivado-red?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+### VLSI & Digital Design
+
+![VLSI](https://img.shields.io/badge/VLSI-C8E6C9?style=flat)
+![Verilog HDL](https://img.shields.io/badge/Verilog_HDL-C8E6C9?style=flat)
+![RTL Design](https://img.shields.io/badge/RTL_Design-C8E6C9?style=flat)
+![Digital Electronics](https://img.shields.io/badge/Digital_Electronics-C8E6C9?style=flat)
+![Combinational Logic](https://img.shields.io/badge/Combinational_Logic-C8E6C9?style=flat)
+![Sequential Logic](https://img.shields.io/badge/Sequential_Logic-C8E6C9?style=flat)
+![FSM Design](https://img.shields.io/badge/FSM_Design-C8E6C9?style=flat)
+![CPU Architecture](https://img.shields.io/badge/CPU_Architecture-C8E6C9?style=flat)
+![Memory Design](https://img.shields.io/badge/Memory_Design-C8E6C9?style=flat)
+![ALU Design](https://img.shields.io/badge/ALU_Design-C8E6C9?style=flat)
+
+### Verification & Testing
+
+![Functional Verification](https://img.shields.io/badge/Functional_Verification-C8E6C9?style=flat)
+![RTL Simulation](https://img.shields.io/badge/RTL_Simulation-C8E6C9?style=flat)
+![Testbench Development](https://img.shields.io/badge/Testbench_Development-C8E6C9?style=flat)
+![Test Vector Generation](https://img.shields.io/badge/Test_Vector_Generation-C8E6C9?style=flat)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-C8E6C9?style=flat)
+![Waveform Analysis](https://img.shields.io/badge/Waveform_Analysis-C8E6C9?style=flat)
+![Debugging](https://img.shields.io/badge/Debugging-C8E6C9?style=flat)
+![Test Automation](https://img.shields.io/badge/Test_Automation-C8E6C9?style=flat)
+
+### FPGA & EDA Tools
+
+![FPGA Implementation](https://img.shields.io/badge/FPGA_Implementation-C8E6C9?style=flat)
+![Xilinx Vivado](https://img.shields.io/badge/Xilinx_Vivado-C8E6C9?style=flat)
+![Xilinx ISE](https://img.shields.io/badge/Xilinx_ISE-C8E6C9?style=flat)
+![Artix-7](https://img.shields.io/badge/Artix--7-C8E6C9?style=flat)
+![XSim](https://img.shields.io/badge/XSim-C8E6C9?style=flat)
+![Synthesis](https://img.shields.io/badge/Synthesis-C8E6C9?style=flat)
+![Timing Analysis](https://img.shields.io/badge/Timing_Analysis-C8E6C9?style=flat)
+
+### Programming & Automation
+
+![Python](https://img.shields.io/badge/Python-C8E6C9?style=flat)
+![C Programming](https://img.shields.io/badge/C_Programming-C8E6C9?style=flat)
+![CSV Processing](https://img.shields.io/badge/CSV_Processing-C8E6C9?style=flat)
+![Data Logging](https://img.shields.io/badge/Data_Logging-C8E6C9?style=flat)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-C8E6C9?style=flat)
+![Result Visualization](https://img.shields.io/badge/Result_Visualization-C8E6C9?style=flat)
+
+### Additional Engineering Domains
+
+![IoT](https://img.shields.io/badge/IoT-C8E6C9?style=flat)
+![PCB Design](https://img.shields.io/badge/PCB_Design-C8E6C9?style=flat)
+![Hardware Security](https://img.shields.io/badge/Hardware_Security-C8E6C9?style=flat)
+
+### Development Tools
+
+![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
+![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
+
 
 | Domain | Skills |
 |---|---|
@@ -50,6 +100,32 @@ FPGA Implementation and Semiconductor Technology.
 | VLSI RTL Design Lab | Digital circuits implemented and simulated in Verilog |
 | Automated Test Data Logger | Python-based automated testing and result analysis |
 
+
+## Currently Learning
+
+### Advanced VLSI & Design Verification
+
+![Advanced Verilog](https://img.shields.io/badge/Advanced_Verilog-FFF2B2?style=flat)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-FFF2B2?style=flat)
+![UVM](https://img.shields.io/badge/UVM-FFF2B2?style=flat)
+![Static Timing Analysis](https://img.shields.io/badge/Static_Timing_Analysis-FFF2B2?style=flat)
+![CMOS VLSI Design](https://img.shields.io/badge/CMOS_VLSI_Design-FFF2B2?style=flat)
+![Assertions](https://img.shields.io/badge/Assertions-FFF2B2?style=flat)
+![Functional Coverage](https://img.shields.io/badge/Functional_Coverage-FFF2B2?style=flat)
+![Constrained Random Verification](https://img.shields.io/badge/Constrained_Random_Verification-FFF2B2?style=flat)
+
+### Programming & Automation
+
+![Advanced Python](https://img.shields.io/badge/Advanced_Python-FFF2B2?style=flat)
+![C Programming](https://img.shields.io/badge/C_Programming-FFF2B2?style=flat)
+![Embedded C](https://img.shields.io/badge/Embedded_C-FFF2B2?style=flat)
+![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-FFF2B2?style=flat)
+
+### Development & Practical Skills
+
+![Git](https://img.shields.io/badge/Git-FFF2B2?style=flat)
+![Linux](https://img.shields.io/badge/Linux-FFF2B2?style=flat)
+
 ## Practical Learning
 
 - HDLBits – Verilog problem solving
@@ -72,15 +148,3 @@ FPGA Implementation and Semiconductor Technology.
 <a href="https://hdlbits.01xz.net/wiki/Special:VlgStats/F61C1910C825ACD3">
   <img src="https://cdn-icons-png.flaticon.com/512/900/900618.png" alt="HDLBits" width="40" height="40">
 </a>
-
-## Technical Domains
-
-![Verilog](https://img.shields.io/badge/Verilog-DDF0FF?style=flat&labelColor=DDF0FF)
-![RTL Design](https://img.shields.io/badge/RTL_Design-blue?style=flat)
-![VLSI](https://img.shields.io/badge/VLSI-blue?style=flat)
-![FPGA](https://img.shields.io/badge/FPGA-blue?style=flat)
-![Python](https://img.shields.io/badge/Python-blue?style=flat)
-![Vivado](https://img.shields.io/badge/Vivado-blue?style=flat)
-![Functional Verification](https://img.shields.io/badge/Functional_Verification-blue?style=flat)
-![Test Automation](https://img.shields.io/badge/Test_Automation-blue?style=flat)
-
