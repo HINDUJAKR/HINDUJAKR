@@ -14,7 +14,7 @@ FPGA Implementation and Semiconductor Technology.
 - B.E. Electronics and Communication Engineering (2023–2027)
 - VLSI Summer Intern at NIT Tiruchirappalli
 - Hands-on experience in Verilog RTL Design and FPGA Implementation
-- Interested in ASIC Design Verification and Verification Automation
+- Interested in Digital Design Verification and Verification Automation
 - Building practical skills through projects and HDLBits
 
 ## Acquired Technical Domains
