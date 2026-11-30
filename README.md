@@ -29,7 +29,7 @@ FPGA Implementation and Semiconductor Technology.
 | Digital Design | Digital Electronics, Verilog, RTL, FSM |
 | Verification | Testbenches, RTL Simulation, Debugging |
 | FPGA | Xilinx Vivado, FPGA Implementation |
-| Programming | Python, C Fundamentals |
+| Programming | Python, C Programming |
 | Automation | Test Vector Generation, CSV Logging |
 
 ## Currently Learning
