@@ -73,3 +73,14 @@ FPGA Implementation and Semiconductor Technology.
   <img src="https://cdn-icons-png.flaticon.com/512/900/900618.png" alt="HDLBits" width="40" height="40">
 </a>
 
+## Technical Domains
+
+![Verilog](https://img.shields.io/badge/Verilog-DDF0FF?style=flat&labelColor=DDF0FF)
+![RTL Design](https://img.shields.io/badge/RTL_Design-blue?style=flat)
+![VLSI](https://img.shields.io/badge/VLSI-blue?style=flat)
+![FPGA](https://img.shields.io/badge/FPGA-blue?style=flat)
+![Python](https://img.shields.io/badge/Python-blue?style=flat)
+![Vivado](https://img.shields.io/badge/Vivado-blue?style=flat)
+![Functional Verification](https://img.shields.io/badge/Functional_Verification-blue?style=flat)
+![Test Automation](https://img.shields.io/badge/Test_Automation-blue?style=flat)
+
