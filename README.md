@@ -70,6 +70,7 @@ FPGA Implementation and Semiconductor Technology.
 
 ### Development Tools
 
+![Git](https://img.shields.io/badge/Git-FFF2B2?style=flat)
 ![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
 
@@ -99,13 +100,10 @@ FPGA Implementation and Semiconductor Technology.
 ### Programming & Automation
 
 ![Advanced Python](https://img.shields.io/badge/Advanced_Python-FFF2B2?style=flat)
-![C Programming](https://img.shields.io/badge/C_Programming-FFF2B2?style=flat)
-![Embedded C](https://img.shields.io/badge/Embedded_C-FFF2B2?style=flat)
 ![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-FFF2B2?style=flat)
 
 ### Development & Practical Skills
 
-![Git](https://img.shields.io/badge/Git-FFF2B2?style=flat)
 ![Linux](https://img.shields.io/badge/Linux-FFF2B2?style=flat)
 
 ## Practical Learning
