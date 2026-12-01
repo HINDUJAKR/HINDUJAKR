@@ -74,14 +74,16 @@ FPGA Implementation and Semiconductor Technology.
 ![GitHub](https://img.shields.io/badge/GitHub-C8E6C9?style=flat)
 ![VS Code](https://img.shields.io/badge/VS_Code-C8E6C9?style=flat)
 
+
 ## Featured Projects
 
 | Project | Description |
 |---|---|
-| 5-Module CPU Architecture | Verilog-based CPU with ALU, PC, CU, IM and DM |
-| Dual Operand ALU | Arithmetic and logical operations using Verilog |
-| VLSI RTL Design Lab | Digital circuits implemented and simulated in Verilog |
-| Automated Test Data Logger | Python-based automated testing and result analysis |
+| [RTL FPGA Verification Framework](https://github.com/HINDUJAKR/RTL_FPGA_Verification_Framework) | Automated RTL functional verification using Verilog testbenches, Python-generated test vectors, regression testing and result analysis. |
+| [5-Module CPU Architecture](https://github.com/HINDUJAKR/5-Module_CPU_Architecture) | Verilog-based CPU with 16 instructions, ALU, PC, CU, instruction memory, data memory and FPGA implementation. |
+| [Verilog RTL Design Lab](https://github.com/HINDUJAKR/Verilog-RTL-Design-Lab) | RTL implementations of combinational and sequential circuits, adder and multiplier architectures, counters and registers. |
+| [Dual Operand ALU](https://github.com/HINDUJAKR/Dual_operand_ALU) | Verilog-based arithmetic and logical operations with testbench development and functional simulation. |
+
 
 
 ## Currently Learning
